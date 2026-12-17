@@ -1,5 +1,13 @@
 import { profile, projects, skills, education, certifications, experience, achievements } from "./data";
 
+function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {text.split("**").map((t, i) => (i % 2 ? <strong key={i}>{t}</strong> : t))}
+    </>
+  );
+}
+
 export default function App() {
   return (
     <>
@@ -17,16 +25,41 @@ export default function App() {
       </header>
 
       <main id="top">
-        <section className="hero wrap">
+                <section className="hero wrap">
           <div className="hero-text">
-            <p className="role">{profile.role}</p>
-            <h1>{profile.pitch}</h1>
+            <h1>
+              Hi, I’m <span className="grad">{profile.name}</span>
+            </h1>
+            <p className="intro">
+              <Rich text={profile.intro} />
+            </p>
+            <ul className="stats">
+              {profile.stats.map((s) => (
+                <li key={s.label}>
+                  <strong>{s.value}</strong>
+                  <span>{s.label}</span>
+                </li>
+              ))}
+            </ul>
             <div className="actions">
               <a className="btn primary" href="#projects">
-                See my projects
+                View my work
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
               </a>
-              <a className="btn" href={profile.resume} download>
+              <a className="btn solid" href={profile.resume} download>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" />
+                </svg>
                 Download resume
+              </a>
+              <a className="btn" href="#contact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                Contact me
               </a>
             </div>
           </div>

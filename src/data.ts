@@ -5,6 +5,13 @@ export const profile = {
   role: "Hello, I'm Gargee Thakur",
   pitch:
     "Turning ideas into digital experiences and meaningful solutions.",
+    intro:
+    "4th year Computer Science student with hands-on experience in **Full-Stack Development**, **Cybersecurity**, and **AI & ML**. I enjoy turning ideas into practical solutions, from intrusion detection models to enterprise web applications.",
+  stats: [
+    { value: "2", label: "Internships" },
+    { value: "4", label: "Major projects" },
+    { value: "1", label: "Research publication" },
+  ],
   about: [
     "I'm a 4th year Computer Science student at NMIMS with a curiosity for technology and a passion for learning and creating. ",
     "I'm interested in exploring different areas of technology, particularly Software Development, Cybersecurity, and Artificial Intelligence. I enjoy working on projects that allow me to turn ideas into practical solutions, experiment with new technologies, and challenge myself to learn something new.",
