@@ -5,6 +5,7 @@
   --muted: #5a6b6f;
   --line: #d5dbd6;
   --accent: #0c6b66;
+  --accent-2: #2f9e8f;
   --accent-ink: #ffffff;
   --alert: #b4540a;
   --alert-bg: #fbeedd;
@@ -12,18 +13,17 @@
   --head: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
-  --accent-2: #2f9e8f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent-2: #a6efe3;
     --bg: #101a1d;
     --surface: #17262b;
     --ink: #e8efec;
     --muted: #9db0b2;
     --line: #2b3d42;
     --accent: #4fc3b8;
+    --accent-2: #a6efe3;
     --accent-ink: #0c1a1c;
     --alert: #f0a35e;
     --alert-bg: #3a2a18;
@@ -63,7 +63,6 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
 .nav nav a { color: var(--muted); text-decoration: none; font-size: 0.98rem; }
 .nav nav a:hover { color: var(--ink); }
 
-/* hero */
 /* hero */
 .hero {
   display: grid; grid-template-columns: 1fr 320px; gap: 56px; align-items: center;
@@ -114,19 +113,9 @@ h1 {
 h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spacing: -0.01em; }
 .prose { max-width: 66ch; }
 .prose p { margin: 0 0 1em; }
-#about .prose { max-width: none; }
 .contact .prose { max-width: none; }
 
-.projects { list-style: none; margin: 0; padding: 0; }
-.project { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 28px 0; border-bottom: 1px solid var(--line); }
-.project:first-child { padding-top: 0; }
-.project-meta p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
-.project-body h3 { font-family: var(--head); font-size: 1.35rem; margin: 0 0 8px; }
-.project-body p { margin: 0 0 10px; max-width: 64ch; }
-.stack { font-family: var(--mono); font-size: 0.84rem; color: var(--muted); }
-.project-body .stack { max-width: none; }
-.links { display: flex; gap: 20px; margin: 0; }
-
+/* about cards */
 .eyebrow { margin: 0 0 8px; color: var(--accent); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
 #about h2 { margin-bottom: 12px; }
 .about-lead { margin: 0 0 36px; max-width: 60ch; color: var(--muted); font-size: 1.1rem; }
@@ -139,6 +128,17 @@ h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spaci
 }
 .card h3 { font-family: var(--head); font-size: 1.2rem; margin: 0 0 8px; }
 .card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+
+/* project / experience rows */
+.projects { list-style: none; margin: 0; padding: 0; }
+.project { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.project:first-child { padding-top: 0; }
+.project-meta p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
+.project-body h3 { font-family: var(--head); font-size: 1.35rem; margin: 0 0 8px; }
+.project-body p { margin: 0 0 10px; max-width: 64ch; }
+.stack { font-family: var(--mono); font-size: 0.84rem; color: var(--muted); }
+.project-body .stack { max-width: none; }
+.links { display: flex; gap: 20px; margin: 0; }
 
 /* skills */
 .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 48px; margin: 0; }
@@ -162,8 +162,8 @@ h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spaci
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 56px; }
   .photo { max-width: 260px; }
+  .cards { grid-template-columns: 1fr; }
   .project { grid-template-columns: 1fr; gap: 6px; }
   .skills { grid-template-columns: 1fr; }
   .nav nav { gap: 14px; }
-    .cards { grid-template-columns: 1fr; }
 }
