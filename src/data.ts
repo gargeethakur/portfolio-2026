@@ -86,11 +86,11 @@ export const projects: Project[] = [
   },
 ];
 
-export const skills: { group: string; items: string[] }[] = [
-  { group: "Programming Languages", items: ["Python", "JavaScript", "Java", "C++"] },
-  { group: "Backend & Databases", items: ["Python", "FastAPI", "Rest APIs", "MongoDB", "MySQL"] },
-  { group: "Frontend", items: ["React", "HTML", "CSS", "JavaScript", "TypeScript", "Vite"] },
-  { group: "Tools & Platforms", items: ["Git", "GitHub", "VS Code", "Docker"] },
+export const skills: { group: string; icon: string; items: string[] }[] = [
+  { group: "Programming Languages", icon: "terminal", items: ["Python", "JavaScript", "Java", "C++"] },
+  { group: "Backend & Databases", icon: "database", items: ["Python", "FastAPI", "Rest APIs", "MongoDB", "MySQL"] },
+  { group: "Frontend", icon: "layout", items: ["React", "HTML", "CSS", "JavaScript", "TypeScript", "Vite"] },
+  { group: "Tools & Platforms", icon: "tools", items: ["Git", "GitHub", "VS Code", "Docker"] },
 ];
 
 export const education = [
