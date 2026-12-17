@@ -1,26 +1,16 @@
-// Edit this file to update the whole site. Replace every "#" link and the email.
+// Edit this file to update the whole site.
 
 export const profile = {
   name: "Gargee Thakur",
-  role: "Hello, I'm Gargee Thakur",
-  pitch:
-    "Turning ideas into digital experiences and meaningful solutions.",
-    intro:
-    "4th year Computer Science student with hands-on experience in **Full-Stack Development**, **Cybersecurity**, and **AI & ML**. I enjoy turning ideas into practical solutions, from intrusion detection models to enterprise web applications.",
+  intro:
+    "4th year Computer Engineering student with hands-on experience in **Full-Stack Development**, **Cybersecurity**, and **AI & ML**. I enjoy turning ideas into practical solutions, from intrusion detection models to enterprise web applications.",
   stats: [
     { value: "2", label: "Internships" },
     { value: "4", label: "Major projects" },
     { value: "1", label: "Research publication" },
   ],
-  about: [
-    "I'm a 4th year Computer Science student at NMIMS with a curiosity for technology and a passion for learning and creating. ",
-    "I'm interested in exploring different areas of technology, particularly Software Development, Cybersecurity, and Artificial Intelligence. I enjoy working on projects that allow me to turn ideas into practical solutions, experiment with new technologies, and challenge myself to learn something new.",
-    "Throughout my academic journey, I've worked on projects such as AI Phishing Detector and Hybrid IDS, along with gaining industry exposure through internship experiences at Reliance Industries Limited and Dani Endeavors. I believe in learning by doing and constantly improving through hands-on experience.",
-    "Beyond coding, I'm always eager to explore new concepts, develop my problem-solving abilities, and take on opportunities that help me grow both personally and professionally.",
-  ],
-
-    aboutTitle: "Building Secure, Intelligent Software",
-    aboutLead:
+  aboutTitle: "Building Secure, Intelligent Software",
+  aboutLead:
     "4th year Computer Engineering student at NMIMS with a focused passion for Software Development, Cybersecurity, and AI & ML.",
   aboutCards: [
     {
@@ -28,8 +18,6 @@ export const profile = {
       title: "Software Development",
       text: "Built full-stack apps with React, TypeScript, FastAPI and MongoDB, including an HR module at Reliance Industries and responsive sites at Dani Endeavors.",
     },
-      summary:
-    "Computer Engineering student with hands-on experience in full-stack development, machine learning and cybersecurity. Built an explainable Hybrid Intrusion Detection System on CICIDS2017, an AI phishing detector for DMs, and enterprise web features at Reliance Industries using React, FastAPI and MongoDB.",
     {
       icon: "shield",
       title: "Cybersecurity",
@@ -41,11 +29,12 @@ export const profile = {
       text: "Trained a custom CNN and fine-tuned DistilBERT for emotion detection, and applied XGBoost, LightGBM and CatBoost to network traffic classification.",
     },
   ],
-
+  summary:
+    "Computer Engineering student with hands-on experience in full-stack development, machine learning and cybersecurity. Built an explainable Hybrid Intrusion Detection System on CICIDS2017, an AI phishing detector for DMs, and enterprise web features at Reliance Industries using React, FastAPI and MongoDB.",
   email: "gargeet16@gmail.com",
   github: "https://github.com/gargeethakur",
   linkedin: "https://www.linkedin.com/in/gargee-thakur/",
-  resume: "/Gargee Thakur - Resume 2026.pdf", 
+  resume: "/Gargee Thakur - Resume 2026.pdf",
 };
 
 export type Project = {
@@ -82,8 +71,9 @@ export const projects: Project[] = [
     summary:
       "A full-stack web app that detects emotions from a live webcam feed and from typed text. A custom CNN classifies faces into 7 emotions, and a fine-tuned DistilBERT model classifies text into 28 emotion classes. The dashboard shows the camera feed, bar charts and sentiment badges.",
     stack: ["Python", "PyTorch", "Flask", "React", "Vite", "DistilBERT"],
-    links: [{ label: "Code", href: "https://github.com/gargeethakur/Multimodal-Emotion-Recognition-System" },
-            { label: "Report", href: "/ML Project Report.pdf" },
+    links: [
+      { label: "Code", href: "https://github.com/gargeethakur/Multimodal-Emotion-Recognition-System" },
+      { label: "Report", href: "/ML Project Report.pdf" },
     ],
   },
   {

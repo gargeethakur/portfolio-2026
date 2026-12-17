@@ -46,7 +46,7 @@ export default function App() {
       </header>
 
       <main id="top">
-                <section className="hero wrap">
+        <section className="hero wrap">
           <div className="hero-text">
             <h1>
               Hi, I’m <span className="grad">{profile.name}</span>
@@ -91,7 +91,7 @@ export default function App() {
           />
         </section>
 
-                <section id="about" className="wrap section">
+        <section id="about" className="wrap section">
           <p className="eyebrow">About me</p>
           <h2>{profile.aboutTitle}</h2>
           <p className="about-lead">{profile.aboutLead}</p>
@@ -104,7 +104,7 @@ export default function App() {
               </li>
             ))}
           </ul>
-                    <div className="summary">
+          <div className="summary">
             <div>
               <h3>Professional Summary</h3>
               <p>{profile.summary}</p>
@@ -184,7 +184,7 @@ export default function App() {
 
         <section id="skills" className="wrap section">
           <h2>Skills</h2>
-                    <dl className="skills">
+          <dl className="skills">
             {skills.map((s) => (
               <div key={s.group}>
                 <dt>{s.group}</dt>
@@ -213,6 +213,13 @@ export default function App() {
                   <p>{x.company}</p>
                   <p>{x.summary}</p>
                   <p className="stack">{x.stack.join(", ")}</p>
+                  {x.certificate && (
+                    <p className="links">
+                      <a href={x.certificate} target="_blank" rel="noreferrer">
+                        View internship certificate
+                      </a>
+                    </p>
+                  )}
                 </div>
               </li>
             ))}
