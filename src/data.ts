@@ -18,6 +18,28 @@ export const profile = {
     "Throughout my academic journey, I've worked on projects such as AI Phishing Detector and Hybrid IDS, along with gaining industry exposure through internship experiences at Reliance Industries Limited and Dani Endeavors. I believe in learning by doing and constantly improving through hands-on experience.",
     "Beyond coding, I'm always eager to explore new concepts, develop my problem-solving abilities, and take on opportunities that help me grow both personally and professionally.",
   ],
+
+    aboutTitle: "Building Secure, Intelligent Software",
+  aboutLead:
+    "4th year Computer Science student at NMIMS with a focused passion for Software Development, Cybersecurity, and AI & ML.",
+  aboutCards: [
+    {
+      icon: "code",
+      title: "Software Development",
+      text: "Built full-stack apps with React, TypeScript, FastAPI and MongoDB, including an HR module at Reliance Industries and responsive sites at Dani Endeavors.",
+    },
+    {
+      icon: "shield",
+      title: "Cybersecurity",
+      text: "Built a Hybrid Intrusion Detection System on CICIDS2017 with explainable gradient boosting models, and an AI phishing detector for WhatsApp and Instagram DMs.",
+    },
+    {
+      icon: "ai",
+      title: "AI & Machine Learning",
+      text: "Trained a custom CNN and fine-tuned DistilBERT for emotion detection, and applied XGBoost, LightGBM and CatBoost to network traffic classification.",
+    },
+  ],
+  
   email: "gargeet16@gmail.com",
   github: "https://github.com/gargeethakur",
   linkedin: "https://www.linkedin.com/in/gargee-thakur/",

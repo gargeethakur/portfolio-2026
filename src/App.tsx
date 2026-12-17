@@ -8,6 +8,27 @@ function Rich({ text }: { text: string }) {
   );
 }
 
+const icons: Record<string, JSX.Element> = {
+  code: (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14" />
+    </svg>
+  ),
+  shield: (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>
+  ),
+  ai: (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="6" y="6" width="12" height="12" rx="2" />
+      <rect x="9" y="9" width="6" height="6" rx="1" />
+      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+    </svg>
+  ),
+};
+
 export default function App() {
   return (
     <>
@@ -70,13 +91,19 @@ export default function App() {
           />
         </section>
 
-        <section id="about" className="wrap section">
-          <h2>About</h2>
-          <div className="prose">
-            {profile.about.map((p) => (
-              <p key={p.slice(0, 20)}>{p}</p>
+                <section id="about" className="wrap section">
+          <p className="eyebrow">About me</p>
+          <h2>{profile.aboutTitle}</h2>
+          <p className="about-lead">{profile.aboutLead}</p>
+          <ul className="cards">
+            {profile.aboutCards.map((c) => (
+              <li key={c.title} className="card">
+                <span className="card-icon">{icons[c.icon]}</span>
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
 
         <section id="education" className="wrap section">
