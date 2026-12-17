@@ -104,6 +104,15 @@ export default function App() {
               </li>
             ))}
           </ul>
+                    <div className="summary">
+            <div>
+              <h3>Professional Summary</h3>
+              <p>{profile.summary}</p>
+            </div>
+            <a className="btn primary" href="#contact">
+              Connect with {profile.name.split(" ")[0]}
+            </a>
+          </div>
         </section>
 
         <section id="education" className="wrap section">

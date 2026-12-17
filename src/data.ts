@@ -20,14 +20,16 @@ export const profile = {
   ],
 
     aboutTitle: "Building Secure, Intelligent Software",
-  aboutLead:
-    "4th year Computer Science student at NMIMS with a focused passion for Software Development, Cybersecurity, and AI & ML.",
+    aboutLead:
+    "4th year Computer Engineering student at NMIMS with a focused passion for Software Development, Cybersecurity, and AI & ML.",
   aboutCards: [
     {
       icon: "code",
       title: "Software Development",
       text: "Built full-stack apps with React, TypeScript, FastAPI and MongoDB, including an HR module at Reliance Industries and responsive sites at Dani Endeavors.",
     },
+      summary:
+    "Computer Engineering student with hands-on experience in full-stack development, machine learning and cybersecurity. Built an explainable Hybrid Intrusion Detection System on CICIDS2017, an AI phishing detector for DMs, and enterprise web features at Reliance Industries using React, FastAPI and MongoDB.",
     {
       icon: "shield",
       title: "Cybersecurity",
@@ -39,7 +41,7 @@ export const profile = {
       text: "Trained a custom CNN and fine-tuned DistilBERT for emotion detection, and applied XGBoost, LightGBM and CatBoost to network traffic classification.",
     },
   ],
-  
+
   email: "gargeet16@gmail.com",
   github: "https://github.com/gargeethakur",
   linkedin: "https://www.linkedin.com/in/gargee-thakur/",

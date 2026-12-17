@@ -118,7 +118,7 @@ h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spaci
 /* about cards */
 .eyebrow { margin: 0 0 8px; color: var(--accent); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
 #about h2 { margin-bottom: 12px; }
-.about-lead { margin: 0 0 36px; max-width: 60ch; color: var(--muted); font-size: 1.1rem; }
+.about-lead { margin: 0 0 36px; color: var(--muted); font-size: 1.05rem; }
 
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
@@ -128,6 +128,14 @@ h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spaci
 }
 .card h3 { font-family: var(--head); font-size: 1.2rem; margin: 0 0 8px; }
 .card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+.summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
+  margin-top: 20px; padding: 24px 28px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+}
+.summary h3 { font-family: var(--head); font-size: 1.2rem; margin: 0 0 6px; }
+.summary p { margin: 0; color: var(--muted); font-size: 0.97rem; max-width: 80ch; }
+.summary .btn { flex: none; }
 
 /* project / experience rows */
 .projects { list-style: none; margin: 0; padding: 0; }
@@ -166,4 +174,5 @@ h2 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 28px; letter-spaci
   .project { grid-template-columns: 1fr; gap: 6px; }
   .skills { grid-template-columns: 1fr; }
   .nav nav { gap: 14px; }
+    .summary { flex-direction: column; align-items: flex-start; gap: 18px; }
 }
